@@ -1,0 +1,25 @@
+# Godot 4
+.godot/
+*.translation
+export.cfg
+export_presets.cfg
+.import/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Builds
+build/
+dist/
+*.exe
+*.pck
+*.zip
+!icon.svg
+launch_log.txt
+launch_out.txt
+launch_err.txt

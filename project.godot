@@ -1,0 +1,47 @@
+; Engine configuration file.
+; ItsTricky — extreme snowboard racer vertical slice
+
+config_version=5
+
+[application]
+
+config/name="ItsTricky"
+config/description="Original extreme snowboard racer — enhanced style, classic trick DNA."
+config/version="0.1.0"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+GameState="*res://scripts/autoload/game_state.gd"
+TrickLibrary="*res://scripts/autoload/trick_library.gd"
+ArtLibrary="*res://scripts/art/art_library.gd"
+Controls="*res://scripts/autoload/controls.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=0
+window/size/initial_position_type=2
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[input]
+
+# Bindings are rebuilt at runtime by scripts/autoload/controls.gd
+# See that file for the canonical control scheme.
+
+[layer_names]
+
+3d_physics/layer_1="world"
+3d_physics/layer_2="rider"
+3d_physics/layer_3="rail"
+3d_physics/layer_4="trigger"
+
+[rendering]
+
+lights_and_shadows/directional_shadow/size=4096
+anti_aliasing/quality/msaa_3d=2
+environment/defaults/default_clear_color=Color(0.45, 0.62, 0.82, 1)
